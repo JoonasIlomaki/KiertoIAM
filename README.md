@@ -2,7 +2,7 @@
 
 **An offline IAM training simulator for a fictional logistics company.** Investigate access decisions, manage identities and document findings without a live tenant or a Microsoft account.
 
-[Try the demo](demo/index.html) · [Test results](docs/TESTING.md) · [Suomenkielinen käyttöohje](docs/KAYTTO.md)
+[Try the demo](https://joonasilomaki.github.io/KiertoIAM/) · [Test results](docs/TESTING.md) · [Suomenkielinen käyttöohje](docs/KAYTTO.md)
 
 **25 exercises** across six labs and three additional scenarios. The administration controls are in English. Instructions and feedback are in Finnish.
 
@@ -14,7 +14,7 @@ A dispatcher changes teams, a transport partner needs temporary access and a dri
 
 Can a driver use Fleet Manager from an unmanaged workstation? Start by checking what the device policy actually enforces.
 
-1. Open [demo/index.html](demo/index.html) on GitHub, download the raw file and open it in a desktop browser. It works offline.
+1. Open the [live demo](https://joonasilomaki.github.io/KiertoIAM/) in a desktop browser. No sign-in or download is required. Reloading the page clears your progress.
 2. Select **Learning dashboard**. Under **LAB 06**, start **Review a Conditional Access policy** with *Aloita ohjattuna* (guided).
 3. Find **Require compliant devices**. Identify the included group, the excluded user and the policy state. Consider whether the policy alone can settle the access question.
 4. Record your findings and select **Tarkista tulos** to check them. Choose *Ilman opastusta* for an independent attempt.
@@ -42,7 +42,7 @@ Each exercise has an isolated directory. The Sandbox is independent. The dashboa
 
 ## Choose a build
 
-| | [Portable edition](KiertoIAM-1.7.html) | [Web demo](demo/index.html) |
+| | [Portable edition](KiertoIAM-1.7.html) | [Web demo](https://joonasilomaki.github.io/KiertoIAM/) |
 |---|---|---|
 | Progress | Browser storage where available | Memory until reload |
 | JSON backup and restore | Yes, including drafts | Excluded from build |
